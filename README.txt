@@ -1,0 +1,2 @@
+This python notebook demonstrates how to create a treemap with the squarify library. The data is from the U.S. Bureau of Transportation Statistics, 2020 number of occupants and nonoccupants fatalities:
+https://www.bts.gov/content/automobile-profile
